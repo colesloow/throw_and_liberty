@@ -1,0 +1,28 @@
+CRS FRANÇAIS — modèle 3D pour Sketchfab
+=========================================
+
+Fichiers
+  crs_officier.obj
+  crs_officier.mtl
+  textures/
+
+Ce n'est pas un scan photogrammétrique (une seule photo ne suffit pas).
+C'est une reconstitution 3D fidèle à la photo : tenue bleu nuit, gilet tactique,
+casque visière relevée, bouclier POLICE, matraque, écussons CRS, étiquette CRS 28.
+Pose debout, tête légèrement tournée vers sa droite, comme sur la photo.
+
+Échelle
+  Mètres. Environ 1,90 m avec le casque. Origine au sol.
+  Axe vertical : Y. Le personnage regarde vers +Z.
+
+Import Sketchfab
+  1. Téléchargez le fichier ZIP (ne séparez pas l'OBJ des textures).
+  2. Sketchfab → Upload → déposez le ZIP.
+  3. Laissez l'unité en mètres. Si le modèle est couché, réglez l'axe Y vers le haut.
+  4. Dans le matériau « Visiere », baissez l'opacité vers 30–40 %
+     et activez la transparence (le fichier MTL contient déjà d = 0.38).
+  5. Éclairage recommandé : studio, ombres douces.
+  6. Les objets sont séparés (Casque, Visiere, Bouclier, Gilet, Matraque…)
+     et peuvent être masqués ou animés dans l'éditeur Sketchfab.
+
+Le bouclier est tenu à gauche du CRS (côté image de droite sur la photo).
